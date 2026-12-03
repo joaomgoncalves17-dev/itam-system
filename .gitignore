@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Node / Frontend ---
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+*.log
+
+# --- Ambiente ---
+.env
+.env.local
+!.env.example
+
+# --- Editor / Sistema ---
+.vscode/
+.DS_Store
+Thumbs.db

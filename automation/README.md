@@ -1,0 +1,1 @@
+Reservado para a Versão 3: scripts de relatórios e inventário.
